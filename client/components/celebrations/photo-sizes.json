@@ -1,0 +1,138 @@
+{
+  "fifteen-01": {
+    "width": 800,
+    "height": 1200
+  },
+  "fifteen-02": {
+    "width": 900,
+    "height": 1200
+  },
+  "fifteen-03": {
+    "width": 900,
+    "height": 1200
+  },
+  "fifteen-04": {
+    "width": 674,
+    "height": 1200
+  },
+  "fifteen-05": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-06": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-07": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-08": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-09": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-10": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-11": {
+    "width": 987,
+    "height": 1500
+  },
+  "fifteen-12": {
+    "width": 1000,
+    "height": 1500
+  },
+  "fifteen-13": {
+    "width": 1500,
+    "height": 1000
+  },
+  "fifteen-14": {
+    "width": 1000,
+    "height": 1500
+  },
+  "fifteen-15": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-16": {
+    "width": 843,
+    "height": 1500
+  },
+  "fifteen-hero": {
+    "width": 1280,
+    "height": 1920
+  },
+  "wedding-01": {
+    "width": 675,
+    "height": 1200
+  },
+  "wedding-02": {
+    "width": 1200,
+    "height": 675
+  },
+  "wedding-03": {
+    "width": 676,
+    "height": 1200
+  },
+  "wedding-04": {
+    "width": 675,
+    "height": 1200
+  },
+  "wedding-05": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-06": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-07": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-08": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-09": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-10": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-11": {
+    "width": 1800,
+    "height": 1013
+  },
+  "wedding-12": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-13": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-14": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-15": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-16": {
+    "width": 1013,
+    "height": 1800
+  },
+  "wedding-hero": {
+    "width": 1080,
+    "height": 1920
+  }
+}

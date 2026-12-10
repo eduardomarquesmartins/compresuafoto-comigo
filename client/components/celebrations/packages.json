@@ -1,0 +1,330 @@
+{
+  "fotoscasamentos": {
+    "title": "Fotografia de casamento",
+    "event": "casamento",
+    "kind": "foto",
+    "packages": [
+      {
+        "name": "Essencial",
+        "description": "O registro do que realmente importa. Uma experiência para guardar os principais momentos da celebração com sensibilidade e qualidade.",
+        "price": 3000,
+        "features": [
+          "Até 4 horas de cobertura",
+          "1 fotógrafo",
+          "Registro da cerimônia",
+          "Início da recepção",
+          "Até 250 fotos editadas",
+          "Entrega digital em alta resolução"
+        ]
+      },
+      {
+        "name": "Plus",
+        "description": "O equilíbrio entre o essencial e o extraordinário. Uma cobertura mais ampla, com mais tempo e mais olhares, para registrar a celebração com ainda mais cuidado.",
+        "price": 3700,
+        "features": [
+          "Até 6 horas de cobertura",
+          "1 fotógrafo",
+          "Making of da noiva",
+          "Cerimônia completa",
+          "Recepção",
+          "Curadoria e edição das imagens selecionadas",
+          "Entrega digital em alta resolução"
+        ]
+      },
+      {
+        "name": "Premium",
+        "description": "Mais detalhes, mais perspectivas, mais histórias. Uma cobertura ampliada para registrar não apenas os grandes acontecimentos, mas também as emoções que fazem cada celebração ser única.",
+        "price": 4500,
+        "features": [
+          "Até 8 horas de cobertura",
+          "2 fotógrafos",
+          "Making of da noiva",
+          "Cerimônia completa",
+          "Recepção e abertura da pista",
+          "Material capturado com curadoria e edição das imagens selecionadas",
+          "Entrega digital"
+        ]
+      },
+      {
+        "name": "Epic",
+        "description": "Uma experiência para reviver cada instante. Uma cobertura mais abrangente, com recursos especiais e atenção aos detalhes para transformar a celebração em uma lembrança ainda mais completa.",
+        "price": 5600,
+        "features": [
+          "Até 10 horas de cobertura",
+          "2 fotógrafos",
+          "Making of da noiva e do noivo",
+          "Cerimônia completa",
+          "Cobertura completa da recepção e pista de dança",
+          "Material capturado com curadoria e edição das imagens selecionadas",
+          "Galeria digital completa",
+          "Entrega prioritária",
+          "Backup dos arquivos"
+        ]
+      }
+    ],
+    "additions": [
+      {
+        "name": "Ensaio fotográfico",
+        "price": "R$ 1.200"
+      },
+      {
+        "name": "Álbum físico",
+        "price": "Sob orçamento"
+      },
+      {
+        "name": "Hora extra",
+        "price": "R$ 400"
+      }
+    ]
+  },
+  "videoscasamentos": {
+    "title": "Vídeo de casamento",
+    "event": "casamento",
+    "kind": "video",
+    "packages": [
+      {
+        "name": "Essencial",
+        "description": "O registro do que realmente importa. Uma experiência para guardar os principais momentos da celebração com sensibilidade e qualidade.",
+        "price": 3500,
+        "features": [
+          "Até 6 horas de cobertura",
+          "2 videomakers",
+          "Making of da noiva e do noivo",
+          "Cerimônia e início da recepção/festa",
+          "Teaser de 1min30s a 2min30s",
+          "Entrega digital em alta resolução",
+          "Não inclui filme de destaques"
+        ]
+      },
+      {
+        "name": "Premium",
+        "description": "Mais detalhes, mais perspectivas, mais histórias. Uma cobertura ampliada para registrar não apenas os grandes acontecimentos, mas também as emoções que fazem cada celebração ser única.",
+        "price": 4500,
+        "features": [
+          "Até 8 horas de cobertura",
+          "2 videomakers",
+          "Making of da noiva e do noivo",
+          "Cerimônia e recepção",
+          "Abertura da pista",
+          "Teaser de 1min30s a 2min30s",
+          "Filme cinematográfico de até 10 minutos"
+        ]
+      },
+      {
+        "name": "Cinematográfico",
+        "description": "Cada cena com cara de cinema. Uma cobertura ampla, com drone e a cerimônia na íntegra, para contar a história do casamento com linguagem cinematográfica.",
+        "price": 5500,
+        "features": [
+          "Até 10 horas de cobertura",
+          "2 videomakers",
+          "Making of da noiva e do noivo",
+          "Cerimônia e festa",
+          "Drone incluso, se o local permitir e houver viabilidade",
+          "Teaser de 1min30s a 2min30s",
+          "Filme cinematográfico de até 15 minutos",
+          "Cerimônia na íntegra"
+        ]
+      },
+      {
+        "name": "Signature",
+        "description": "Uma experiência para reviver cada instante. Uma cobertura mais abrangente, com recursos especiais e atenção aos detalhes para transformar a celebração em uma lembrança ainda mais completa.",
+        "price": 6900,
+        "features": [
+          "Até 12 horas de cobertura",
+          "2 videomakers",
+          "Making of da noiva e do noivo",
+          "Cerimônia e festa",
+          "Drone incluso, se o local permitir e houver viabilidade",
+          "Teaser de 1min30s a 2min30s",
+          "Filme cinematográfico de até 20 minutos",
+          "Cerimônia na íntegra",
+          "Same Day Edit",
+          "Entrega prioritária"
+        ]
+      }
+    ],
+    "additions": [
+      {
+        "name": "Ensaio cinematográfico",
+        "price": "R$ 1.500"
+      },
+      {
+        "name": "Drone avulso",
+        "price": "R$ 800"
+      },
+      {
+        "name": "Same Day Edit",
+        "price": "R$ 1.500"
+      },
+      {
+        "name": "Depoimentos de convidados",
+        "price": "R$ 600"
+      },
+      {
+        "name": "Gravação das fotos protocolares",
+        "price": "R$ 500"
+      }
+    ]
+  },
+  "fotos15anos": {
+    "title": "Fotografia de 15 anos",
+    "event": "15 anos",
+    "kind": "foto",
+    "packages": [
+      {
+        "name": "Essencial",
+        "description": "O registro do que realmente importa. Uma experiência para guardar os principais momentos da celebração com sensibilidade e qualidade.",
+        "price": 2700,
+        "features": [
+          "Até 4 horas de cobertura",
+          "1 fotógrafo",
+          "Cobertura da festa",
+          "Até 200 fotos editadas",
+          "Entrega digital em alta resolução"
+        ]
+      },
+      {
+        "name": "Plus",
+        "description": "O equilíbrio entre o essencial e o extraordinário. Uma cobertura mais ampla, com mais tempo e mais olhares, para registrar a celebração com ainda mais cuidado.",
+        "price": 3100,
+        "features": [
+          "Até 6 horas de cobertura",
+          "1 fotógrafo",
+          "Making of da debutante",
+          "Cobertura da cerimônia e festa",
+          "Curadoria e edição das imagens selecionadas",
+          "Entrega digital em alta resolução"
+        ]
+      },
+      {
+        "name": "Premium",
+        "description": "Mais detalhes, mais perspectivas, mais histórias. Uma cobertura ampliada para registrar não apenas os grandes acontecimentos, mas também as emoções que fazem cada celebração ser única.",
+        "price": 3500,
+        "features": [
+          "Até 8 horas de cobertura",
+          "2 fotógrafos",
+          "Making of da debutante",
+          "Cobertura da cerimônia e festa",
+          "Abertura da pista de dança",
+          "Material capturado com curadoria e edição das imagens selecionadas",
+          "Entrega digital"
+        ]
+      },
+      {
+        "name": "Epic",
+        "description": "Uma experiência para reviver cada instante. Uma cobertura mais abrangente, com recursos especiais e atenção aos detalhes para transformar a celebração em uma lembrança ainda mais completa.",
+        "price": 4800,
+        "features": [
+          "Até 10 horas de cobertura",
+          "2 fotógrafos",
+          "Making of completo",
+          "Cobertura completa da festa",
+          "Material capturado com curadoria e edição das imagens selecionadas",
+          "Ensaio fotográfico incluso (contratante paga apenas o deslocamento)",
+          "Galeria digital completa",
+          "Entrega prioritária",
+          "Backup dos arquivos"
+        ]
+      }
+    ],
+    "additions": [
+      {
+        "name": "Ensaio fotográfico",
+        "price": "R$ 1.100"
+      },
+      {
+        "name": "Álbum físico",
+        "price": "Sob orçamento"
+      },
+      {
+        "name": "Hora extra",
+        "price": "R$ 350"
+      }
+    ]
+  },
+  "videos15anos": {
+    "title": "Vídeo de 15 anos",
+    "event": "15 anos",
+    "kind": "video",
+    "packages": [
+      {
+        "name": "Essencial",
+        "description": "O registro do que realmente importa. Uma experiência para guardar os principais momentos da celebração com sensibilidade e qualidade.",
+        "price": 2300,
+        "features": [
+          "Até 6 horas de cobertura",
+          "1 filmmaker",
+          "Cobertura do evento",
+          "Teaser cinematográfico de 2 a 3 minutos",
+          "Entrega digital"
+        ]
+      },
+      {
+        "name": "Plus",
+        "description": "O equilíbrio entre o essencial e o extraordinário. Uma cobertura mais ampla, com mais tempo e mais olhares, para registrar a celebração com ainda mais cuidado.",
+        "price": 3000,
+        "features": [
+          "Até 8 horas de cobertura",
+          "1 filmmaker",
+          "Making of da debutante",
+          "Cerimônia e festa",
+          "Teaser cinematográfico",
+          "Filme de até 8 minutos",
+          "Entrega digital"
+        ]
+      },
+      {
+        "name": "Premium",
+        "description": "Mais detalhes, mais perspectivas, mais histórias. Uma cobertura ampliada para registrar não apenas os grandes acontecimentos, mas também as emoções que fazem cada celebração ser única.",
+        "price": 3800,
+        "features": [
+          "Até 8 horas de cobertura",
+          "2 filmmakers",
+          "Making of da debutante",
+          "Cerimônia e festa",
+          "Abertura da pista",
+          "Teaser cinematográfico",
+          "Filme de até 15 minutos",
+          "Entrega digital"
+        ]
+      },
+      {
+        "name": "Epic",
+        "description": "Uma experiência para reviver cada instante. Uma cobertura mais abrangente, com recursos especiais e atenção aos detalhes para transformar a celebração em uma lembrança ainda mais completa.",
+        "price": 5000,
+        "features": [
+          "Até 12 horas de cobertura",
+          "2 filmmakers",
+          "Making of completo",
+          "Ensaio cinematográfico incluso (contratante paga apenas o deslocamento)",
+          "Drone, se o local permitir e houver viabilidade",
+          "Same Day Edit produzido e exibido durante a festa",
+          "Filme de até 15 minutos",
+          "Entrega prioritária e digital"
+        ]
+      }
+    ],
+    "additions": [
+      {
+        "name": "Ensaio cinematográfico",
+        "price": "R$ 1.500"
+      },
+      {
+        "name": "Drone avulso",
+        "price": "R$ 800"
+      },
+      {
+        "name": "Same Day Edit",
+        "price": "R$ 1.500"
+      },
+      {
+        "name": "Depoimentos de convidados",
+        "price": "R$ 600"
+      },
+      {
+        "name": "Gravação das fotos protocolares",
+        "price": "R$ 500"
+      }
+    ]
+  }
+}

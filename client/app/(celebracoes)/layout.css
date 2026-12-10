@@ -1,0 +1,37 @@
+/* Keep the existing store footer and cart out of the celebration pages. */
+body:has([data-celebrations]) footer:not([data-celebrations] footer),
+body:has([data-celebrations]) [data-cart-drawer] {
+  display: none !important;
+}
+
+html:has([data-celebrations]) {
+  --brand: #f2541b;
+  scrollbar-color: #f2541b #050505;
+  scrollbar-width: thin;
+}
+
+body:has([data-celebrations]) {
+  background: #050505;
+  min-width: 0;
+}
+
+html:has([data-celebrations])::-webkit-scrollbar,
+body:has([data-celebrations])::-webkit-scrollbar {
+  width: 6px;
+}
+
+html:has([data-celebrations])::-webkit-scrollbar-track,
+body:has([data-celebrations])::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+html:has([data-celebrations])::-webkit-scrollbar-thumb,
+body:has([data-celebrations])::-webkit-scrollbar-thumb {
+  background: #f2541b;
+  border-radius: 999px;
+}
+
+html:has([data-celebrations])::-webkit-scrollbar-thumb:hover,
+body:has([data-celebrations])::-webkit-scrollbar-thumb:hover {
+  background: #ff6b35;
+}
