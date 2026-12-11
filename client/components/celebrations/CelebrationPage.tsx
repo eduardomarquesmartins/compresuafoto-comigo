@@ -362,6 +362,9 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
       </main>
 
       <footer className={styles.footer}>
+        <Link href="/" className={styles.logo} aria-label="Feerfilmes, voltar ao início">
+          <Image src="/feerfilmes/logo.png" width={240} height={34} alt="Feerfilmes" />
+        </Link>
         <p>© 2026 Feerfilmes. Todos os direitos reservados.</p>
       </footer>
     </div>
