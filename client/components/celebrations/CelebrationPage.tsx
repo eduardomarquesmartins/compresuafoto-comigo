@@ -223,6 +223,7 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                 >
                   <div className={styles.filmFrame}>
                     {"driveId" in film ? (
+                      <>
                       <iframe
                         src={`https://drive.google.com/file/d/${film.driveId}/preview`}
                         title={`${film.title}, ${film.label}`}
@@ -230,6 +231,8 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                         allow="autoplay; fullscreen"
                         allowFullScreen
                       />
+                      <span className={styles.driveShortcutCover} aria-hidden="true" />
+                      </>
                     ) : <video
                       controls
                       playsInline

@@ -557,9 +557,19 @@
 }
 
 .filmFrame {
+  position: relative;
   border: 1px solid var(--border);
   border-radius: 12px;
   overflow: hidden;
+  background: #000;
+}
+
+.driveShortcutCover {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 64px;
+  height: 64px;
   background: #000;
 }
 
