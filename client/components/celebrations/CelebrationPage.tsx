@@ -44,7 +44,7 @@ function formatPriceParts(value: number) {
 }
 
 function contact(subject: string) {
-  return `https://wa.me/5551989794082?text=${encodeURIComponent(
+  return `https://wa.me/5551980154935?text=${encodeURIComponent(
     `Olá! Gostaria de saber mais sobre ${subject}. Minha data e local do evento são: `,
   )}`;
 }
@@ -60,7 +60,7 @@ const heroBgImages: Record<CelebrationSlug, string> = {
   fotoscasamentos: "/feerfilmes/wedding-hero-photo.jpg?v=2",
   videoscasamentos: "/feerfilmes/wedding-hero-video.jpg?v=2",
   fotos15anos: "/feerfilmes/fifteen-hero-photo.jpg?v=2",
-  videos15anos: "/feerfilmes/fifteen-hero-video.jpg?v=2",
+  videos15anos: "/feerfilmes/fifteen-isabela-hero.jpg",
 };
 
 const tierSubtitles = [
@@ -80,7 +80,8 @@ function getFeatureIcon(feature: string, isVideo: boolean) {
   if (lower.includes("fotógrafo")) return Camera;
   if (lower.includes("videomaker") || lower.includes("filmmaker")) return Video;
   if (lower.includes("same day") || lower.includes("prioritária")) return Zap;
-  if (lower.includes("drone") || lower.includes("ensaio")) return Sparkles;
+  if (lower.includes("ensaio")) return isVideo ? Clapperboard : Camera;
+  if (lower.includes("drone")) return Sparkles;
   if (lower.includes("teaser") || lower.includes("filme") || lower.includes("cerimônia na íntegra")) {
     return Film;
   }
@@ -218,14 +219,22 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
               {films.map((film, i) => (
                 <figure
                   key={film.file}
-                  className={`${styles.filmCard} ${i === 0 && films.length % 2 === 1 ? styles.leadFilm : ""}`}
+                  className={`${styles.filmCard} ${wedding && i === 0 && films.length % 2 === 1 ? styles.leadFilm : ""}`}
                 >
                   <div className={styles.filmFrame}>
-                    <video
+                    {"driveId" in film ? (
+                      <iframe
+                        src={`https://drive.google.com/file/d/${film.driveId}/preview`}
+                        title={`${film.title}, ${film.label}`}
+                        loading="lazy"
+                        allow="autoplay; fullscreen"
+                        allowFullScreen
+                      />
+                    ) : <video
                       controls
                       playsInline
                       preload="none"
-                      poster={`/feerfilmes/${film.file}.jpg`}
+                      poster={"poster" in film && typeof film.poster === "string" ? film.poster : `/feerfilmes/${film.file}.jpg`}
                       aria-label={`${film.title}, ${film.label}`}
                     >
                       <source
@@ -237,7 +246,7 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                         Abrir o filme
                       </a>
                       .
-                    </video>
+                    </video>}
                   </div>
                   <figcaption>
                     <h3>{film.title}</h3>
@@ -297,6 +306,10 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                   <ul className={styles.planFeatures}>
                     {pack.features.map((feature) => {
                       const excluded = feature.startsWith("Não inclui");
+                      const includedEpicSession =
+                        (slug === "videos15anos" || slug === "fotos15anos") &&
+                        pack.name === "Epic" &&
+                        feature.startsWith("Ensaio") && feature.includes("incluso");
                       const Icon = getFeatureIcon(feature, video);
                       return (
                         <li
@@ -304,7 +317,11 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                           className={excluded ? styles.featureMuted : undefined}
                         >
                           <Icon size={17} aria-hidden="true" />
-                          <span>{feature}</span>
+                          <span>
+                            {includedEpicSession ? (
+                              <del>{feature} + R$ 1.500</del>
+                            ) : feature}
+                          </span>
                         </li>
                       );
                     })}

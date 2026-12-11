@@ -180,7 +180,8 @@
           "1 fotógrafo",
           "Cobertura da festa",
           "Até 200 fotos editadas",
-          "Entrega digital em alta resolução"
+          "Entrega digital em alta resolução",
+          "Ensaio fotográfico: + R$ 1.500"
         ]
       },
       {
@@ -193,7 +194,8 @@
           "Making of da debutante",
           "Cobertura da cerimônia e festa",
           "Curadoria e edição das imagens selecionadas",
-          "Entrega digital em alta resolução"
+          "Entrega digital em alta resolução",
+          "Ensaio fotográfico: + R$ 1.500"
         ]
       },
       {
@@ -207,7 +209,8 @@
           "Cobertura da cerimônia e festa",
           "Abertura da pista de dança",
           "Material capturado com curadoria e edição das imagens selecionadas",
-          "Entrega digital"
+          "Entrega digital",
+          "Ensaio fotográfico: + R$ 1.500"
         ]
       },
       {
@@ -220,17 +223,17 @@
           "Making of completo",
           "Cobertura completa da festa",
           "Material capturado com curadoria e edição das imagens selecionadas",
-          "Ensaio fotográfico incluso (contratante paga apenas o deslocamento)",
           "Galeria digital completa",
           "Entrega prioritária",
-          "Backup dos arquivos"
+          "Backup dos arquivos",
+          "Ensaio fotográfico incluso (contratante paga apenas o deslocamento)"
         ]
       }
     ],
     "additions": [
       {
         "name": "Ensaio fotográfico",
-        "price": "R$ 1.100"
+        "price": "R$ 1.500"
       },
       {
         "name": "Álbum físico",
@@ -256,7 +259,8 @@
           "1 filmmaker",
           "Cobertura do evento",
           "Teaser cinematográfico de 2 a 3 minutos",
-          "Entrega digital"
+          "Entrega digital",
+          "Ensaio cinematográfico: + R$ 1.500"
         ]
       },
       {
@@ -270,7 +274,8 @@
           "Cerimônia e festa",
           "Teaser cinematográfico",
           "Filme de até 8 minutos",
-          "Entrega digital"
+          "Entrega digital",
+          "Ensaio cinematográfico: + R$ 1.500"
         ]
       },
       {
@@ -285,7 +290,8 @@
           "Abertura da pista",
           "Teaser cinematográfico",
           "Filme de até 15 minutos",
-          "Entrega digital"
+          "Entrega digital",
+          "Ensaio cinematográfico: + R$ 1.500"
         ]
       },
       {
@@ -296,11 +302,11 @@
           "Até 12 horas de cobertura",
           "2 filmmakers",
           "Making of completo",
-          "Ensaio cinematográfico incluso (contratante paga apenas o deslocamento)",
           "Drone, se o local permitir e houver viabilidade",
           "Same Day Edit produzido e exibido durante a festa",
           "Filme de até 15 minutos",
-          "Entrega prioritária e digital"
+          "Entrega prioritária e digital",
+          "Ensaio cinematográfico incluso (contratante paga apenas o deslocamento)"
         ]
       }
     ],

@@ -216,12 +216,44 @@ export const weddingFilms = [
 
 export const fifteenFilms = [
   {
-    file: "fifteen-film",
+    file: "fifteen-isabela-ensaio",
+    poster: "/feerfilmes/fifteen-isabela-hero.jpg",
+    title: "Isabela, 15 anos",
+    label: "Ensaio cinematográfico",
+    description: "Ensaio cinematográfico da Isabela.",
+    duration: "02:35",
+  },
+  {
+    file: "fifteen-pi-save-the-date",
+    driveId: "1pPXw3bM9p7jBfG0JG83y2-yimt-Uvulc",
+    title: "Pi, 15 anos",
+    label: "Save the date",
+    description: "Save the date de 15 anos.",
+    duration: "",
+  },
+  {
+    file: "fifteen-isa-filme-completo",
+    driveId: "1oow-8XMbV3e7kWrWHTuPZOhyplnT4-zB",
     title: "Isa, 15 anos",
+    label: "Filme de 15 anos",
+    description: "O filme da celebração de 15 anos da Isa.",
+    duration: "",
+  },
+  {
+    file: "fifteen-camille",
+    driveId: "1MEl3SUvmFk6cqcBWGUfvVIHnaO3GSpSf",
+    title: "Camille, 15 anos",
+    label: "Filme de 15 anos",
+    description: "O vídeo da celebração de 15 anos da Camille.",
+    duration: "",
+  },
+  {
+    file: "fifteen-pi-teaser",
+    driveId: "1RlK2gbVGFzxlZisz9dRW3y6teaQ5rV4Y",
+    title: "Pi, 15 anos",
     label: "Teaser de 15 anos",
-    description:
-      "Dos preparativos à pista. Uma noite contada em movimento, com a energia de quem estava lá.",
-    duration: "02:27",
+    description: "Teaser da celebração de 15 anos.",
+    duration: "",
   },
   {
     file: "fifteen-alice",
@@ -238,6 +270,14 @@ export const fifteenFilms = [
     description:
       "Um recorte vibrante da festa de 15 anos da Isadora para reviver cada instante.",
     duration: "01:40",
+  },
+  {
+    file: "fifteen-film",
+    title: "Isa, 15 anos",
+    label: "Teaser de 15 anos",
+    description:
+      "Dos preparativos à pista. Uma noite contada em movimento, com a energia de quem estava lá.",
+    duration: "02:27",
   },
   {
     file: "fifteen-isadora-ensaio",
@@ -316,7 +356,7 @@ export const questions = {
     {
       question: "O ensaio fotográfico está incluso?",
       answer:
-        "O Epic inclui ensaio fotográfico, e o contratante paga apenas o deslocamento. Para os outros pacotes, o ensaio está na tabela como adicional de R$ 1.100.",
+        "O Epic inclui ensaio fotográfico, e o contratante paga apenas o deslocamento. Para os outros pacotes, o ensaio está na tabela como adicional de R$ 1.500.",
     },
     {
       question: "Quantas fotos recebo?",
