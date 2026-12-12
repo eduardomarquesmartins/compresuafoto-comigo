@@ -276,7 +276,7 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                       <sup>{cents}</sup>
                     </p>
                     <div className={`${styles.sessionPrice} ${sessionIncluded ? styles.sessionIncluded : ""}`}>
-                      <span className={styles.sessionEyebrow}>{video ? <Clapperboard size={14} aria-hidden="true" /> : <Camera size={14} aria-hidden="true" />} {wedding ? "ANTES DO GRANDE DIA" : "UMA EXPERIÊNCIA SÓ SUA"}</span>
+                      <span className={styles.sessionEyebrow}>{video ? <Clapperboard size={14} aria-hidden="true" /> : <Camera size={14} aria-hidden="true" />} {sessionIncluded ? "BENEFÍCIO INCLUSO" : "ADICIONAL OPCIONAL"}</span>
                       <span className={styles.sessionName}>{wedding ? "Pré-wedding" : video ? "Ensaio" : "Ensaio fotográfico"}</span>
                       {sessionIncluded ? (
                         <>
@@ -291,6 +291,7 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
 
                   <div className={styles.planDivider} aria-hidden="true" />
 
+                  <p className={styles.includedTitle}>O QUE ESTÁ INCLUSO</p>
                   <ul className={styles.planFeatures}>
                     {pack.features.map((feature) => {
                       const excluded = feature.startsWith("Não inclui");
