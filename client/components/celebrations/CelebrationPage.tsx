@@ -9,7 +9,6 @@ import {
   Film,
   Mic,
   Minus,
-  Sparkles,
   Users,
   Video,
   Zap,
@@ -22,6 +21,7 @@ import {
   weddingPhotos,
 } from "./content";
 import Gallery from "./Gallery";
+import PortfolioVideo from "./PortfolioVideo";
 import styles from "./celebrations.module.css";
 
 export type CelebrationSlug = keyof typeof packages;
@@ -70,6 +70,22 @@ const tierSubtitles = [
   "Experiência Completa",
 ];
 
+function DroneIcon({ size = 20 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M10 10 7 7" />
+      <path d="m14 10 3-3" />
+      <path d="m10 14-3 3" />
+      <path d="m14 14 3 3" />
+      <rect x="9.5" y="9.5" width="5" height="5" rx="1" />
+      <circle cx="5.5" cy="5.5" r="2.5" />
+      <circle cx="18.5" cy="5.5" r="2.5" />
+      <circle cx="5.5" cy="18.5" r="2.5" />
+      <circle cx="18.5" cy="18.5" r="2.5" />
+    </svg>
+  );
+}
+
 function getFeatureIcon(feature: string, isVideo: boolean) {
   const lower = feature.toLowerCase();
   if (lower.startsWith("não inclui")) return Minus;
@@ -81,7 +97,7 @@ function getFeatureIcon(feature: string, isVideo: boolean) {
   if (lower.includes("videomaker") || lower.includes("filmmaker")) return Video;
   if (lower.includes("same day") || lower.includes("prioritária")) return Zap;
   if (lower.includes("ensaio")) return isVideo ? Clapperboard : Camera;
-  if (lower.includes("drone")) return Sparkles;
+  if (lower.includes("drone")) return DroneIcon;
   if (lower.includes("teaser") || lower.includes("filme") || lower.includes("cerimônia na íntegra")) {
     return Film;
   }
@@ -90,10 +106,10 @@ function getFeatureIcon(feature: string, isVideo: boolean) {
 
 function renderAdditionIcon(name: string) {
   const lower = name.toLowerCase();
-  if (lower.includes("ensaio cinematográfico")) {
+  if (lower.includes("cinematográfico") && (lower.includes("ensaio") || lower.includes("pré-wedding"))) {
     return <Clapperboard size={19} aria-hidden="true" />;
   }
-  if (lower.includes("ensaio fotográfico")) {
+  if (lower.includes("fotográfico") && (lower.includes("ensaio") || lower.includes("pré-wedding"))) {
     return <Camera size={19} aria-hidden="true" />;
   }
   if (lower.includes("álbum")) {
@@ -103,29 +119,7 @@ function renderAdditionIcon(name: string) {
     return <Clock size={19} aria-hidden="true" />;
   }
   if (lower.includes("drone")) {
-    return (
-      <svg
-        width="20"
-        height="20"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.75"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M10 10 7 7" />
-        <path d="m14 10 3-3" />
-        <path d="m10 14-3 3" />
-        <path d="m14 14 3 3" />
-        <rect x="9.5" y="9.5" width="5" height="5" rx="1" />
-        <circle cx="5.5" cy="5.5" r="2.5" />
-        <circle cx="18.5" cy="5.5" r="2.5" />
-        <circle cx="5.5" cy="18.5" r="2.5" />
-        <circle cx="18.5" cy="18.5" r="2.5" />
-      </svg>
-    );
+    return <DroneIcon />;
   }
   if (lower.includes("same day")) {
     return <Zap size={19} aria-hidden="true" />;
@@ -222,34 +216,11 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                   className={`${styles.filmCard} ${wedding && i === 0 && films.length % 2 === 1 ? styles.leadFilm : ""}`}
                 >
                   <div className={styles.filmFrame}>
-                    {"driveId" in film ? (
-                      <>
-                      <iframe
-                        src={`https://drive.google.com/file/d/${film.driveId}/preview`}
-                        title={`${film.title}, ${film.label}`}
-                        loading="lazy"
-                        allow="autoplay; fullscreen"
-                        allowFullScreen
-                      />
-                      <span className={styles.driveShortcutCover} aria-hidden="true" />
-                      </>
-                    ) : <video
-                      controls
-                      playsInline
-                      preload="none"
+                    <PortfolioVideo
+                      file={film.file}
                       poster={"poster" in film && typeof film.poster === "string" ? film.poster : `/feerfilmes/${film.file}.jpg`}
-                      aria-label={`${film.title}, ${film.label}`}
-                    >
-                      <source
-                        src={`/feerfilmes/${film.file}.mp4`}
-                        type="video/mp4"
-                      />
-                      Seu navegador não suporta este vídeo.{" "}
-                      <a href={`/feerfilmes/${film.file}.mp4`}>
-                        Abrir o filme
-                      </a>
-                      .
-                    </video>}
+                      label={`${film.title}, ${film.label}`}
+                    />
                   </div>
                   <figcaption>
                     <h3>{film.title}</h3>
@@ -276,6 +247,8 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
           <div className={styles.plansGrid}>
             {page.packages.map((pack, i) => {
               const { whole, cents } = formatPriceParts(pack.price);
+              const sessionIncluded = !wedding && pack.name === "Epic";
+              const sessionPrice = page.additions[0].price;
               const tierClass =
                 [
                   styles.planTier1,
@@ -302,6 +275,18 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                       <span>R$ {whole}</span>
                       <sup>{cents}</sup>
                     </p>
+                    <div className={`${styles.sessionPrice} ${sessionIncluded ? styles.sessionIncluded : ""}`}>
+                      <span className={styles.sessionEyebrow}>{video ? <Clapperboard size={14} aria-hidden="true" /> : <Camera size={14} aria-hidden="true" />} {wedding ? "ANTES DO GRANDE DIA" : "UMA EXPERIÊNCIA SÓ SUA"}</span>
+                      <span className={styles.sessionName}>{wedding ? "Pré-wedding" : video ? "Ensaio" : "Ensaio fotográfico"}</span>
+                      {sessionIncluded ? (
+                        <>
+                          <strong className={styles.sessionOffer}>INCLUSO NO EPIC <del>{sessionPrice}</del></strong>
+                          <span className={styles.sessionNote}>Contratante paga apenas o deslocamento</span>
+                        </>
+                      ) : (
+                        <strong className={styles.sessionOffer}><small>Adicione por</small> + {sessionPrice}</strong>
+                      )}
+                    </div>
                   </div>
 
                   <div className={styles.planDivider} aria-hidden="true" />
@@ -309,10 +294,6 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                   <ul className={styles.planFeatures}>
                     {pack.features.map((feature) => {
                       const excluded = feature.startsWith("Não inclui");
-                      const includedEpicSession =
-                        (slug === "videos15anos" || slug === "fotos15anos") &&
-                        pack.name === "Epic" &&
-                        feature.startsWith("Ensaio") && feature.includes("incluso");
                       const Icon = getFeatureIcon(feature, video);
                       return (
                         <li
@@ -320,11 +301,7 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                           className={excluded ? styles.featureMuted : undefined}
                         >
                           <Icon size={17} aria-hidden="true" />
-                          <span>
-                            {includedEpicSession ? (
-                              <del>{feature} + R$ 1.500</del>
-                            ) : feature}
-                          </span>
+                          <span>{feature}</span>
                         </li>
                       );
                     })}

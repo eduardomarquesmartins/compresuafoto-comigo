@@ -239,7 +239,6 @@ export const fifteenFilms = [
   },
   {
     file: "fifteen-pi-save-the-date",
-    driveId: "1pPXw3bM9p7jBfG0JG83y2-yimt-Uvulc",
     title: "Pi, 15 anos",
     label: "Save the date",
     description: "Save the date de 15 anos.",
@@ -247,7 +246,6 @@ export const fifteenFilms = [
   },
   {
     file: "fifteen-isa-filme-completo",
-    driveId: "1oow-8XMbV3e7kWrWHTuPZOhyplnT4-zB",
     title: "Isa, 15 anos",
     label: "Filme de 15 anos",
     description: "O filme da celebração de 15 anos da Isa.",
@@ -255,7 +253,6 @@ export const fifteenFilms = [
   },
   {
     file: "fifteen-camille",
-    driveId: "1MEl3SUvmFk6cqcBWGUfvVIHnaO3GSpSf",
     title: "Camille, 15 anos",
     label: "Filme de 15 anos",
     description: "O vídeo da celebração de 15 anos da Camille.",
@@ -263,7 +260,6 @@ export const fifteenFilms = [
   },
   {
     file: "fifteen-pi-teaser",
-    driveId: "1RlK2gbVGFzxlZisz9dRW3y6teaQ5rV4Y",
     title: "Pi, 15 anos",
     label: "Teaser de 15 anos",
     description: "Teaser da celebração de 15 anos.",
@@ -329,7 +325,7 @@ export const questions = {
     {
       question: "Posso incluir ensaio e álbum físico?",
       answer:
-        "Sim. O ensaio fotográfico está na tabela como adicional de R$ 1.200. O álbum físico é sob orçamento. A hora extra de fotografia de casamento custa R$ 400.",
+        "O pré-wedding fotográfico pode ser adicionado aos planos por R$ 1.200. O álbum físico é sob orçamento. A hora extra de fotografia de casamento custa R$ 400.",
     },
     bookingQuestion,
   ],
@@ -337,7 +333,7 @@ export const questions = {
     {
       question: "O Essencial também entrega um filme longo?",
       answer:
-        "Não. O Essencial inclui teaser de 1min30s a 2min30s e não inclui filme de destaques. O Premium inclui filme cinematográfico de até 10 minutos; o Cinematográfico, até 15 minutos; o Signature, até 20 minutos.",
+        "Não. O Essencial inclui teaser de 1min30s a 2min30s e não inclui filme de destaques. O Premium inclui filme de até 10 minutos; o Cinematográfico, até 15 minutos; o Signature, até 20 minutos.",
     },
     {
       question: "Em quais pacotes a cerimônia vem na íntegra?",
@@ -370,7 +366,7 @@ export const questions = {
     {
       question: "O ensaio fotográfico está incluso?",
       answer:
-        "O Epic inclui ensaio fotográfico, e o contratante paga apenas o deslocamento. Para os outros pacotes, o ensaio está na tabela como adicional de R$ 1.500.",
+        "O Epic inclui ensaio fotográfico, e o contratante paga apenas o deslocamento. Para os outros pacotes, o ensaio está na tabela como adicional de R$ 1.100.",
     },
     {
       question: "Quantas fotos recebo?",
@@ -391,9 +387,9 @@ export const questions = {
         "O teaser reúne um recorte breve da celebração. O Essencial prevê teaser cinematográfico de 2 a 3 minutos. O Plus inclui teaser e filme de até 8 minutos; o Premium inclui teaser e filme de até 15 minutos. O Epic prevê filme de até 15 minutos e outros recursos próprios; o teaser não está listado nesse pacote.",
     },
     {
-      question: "O ensaio cinematográfico está incluso?",
+      question: "O ensaio está incluso?",
       answer:
-        "O Epic inclui ensaio cinematográfico, com deslocamento pago pelo contratante. Também é possível contratar o ensaio como adicional de R$ 1.500.",
+        "O Epic inclui ensaio, com deslocamento pago pelo contratante. Também é possível contratar o ensaio como adicional de R$ 1.500.",
     },
     {
       question: "Quais recursos fazem parte do Epic?",

@@ -64,7 +64,7 @@
     ],
     "additions": [
       {
-        "name": "Ensaio fotográfico",
+        "name": "Pré-wedding fotográfico",
         "price": "R$ 1.200"
       },
       {
@@ -107,7 +107,7 @@
           "Cerimônia e recepção",
           "Abertura da pista",
           "Teaser de 1min30s a 2min30s",
-          "Filme cinematográfico de até 10 minutos"
+          "Filme de até 10 minutos"
         ]
       },
       {
@@ -121,7 +121,7 @@
           "Cerimônia e festa",
           "Drone incluso, se o local permitir e houver viabilidade",
           "Teaser de 1min30s a 2min30s",
-          "Filme cinematográfico de até 15 minutos",
+          "Filme de até 15 minutos",
           "Cerimônia na íntegra"
         ]
       },
@@ -136,7 +136,7 @@
           "Cerimônia e festa",
           "Drone incluso, se o local permitir e houver viabilidade",
           "Teaser de 1min30s a 2min30s",
-          "Filme cinematográfico de até 20 minutos",
+          "Filme de até 20 minutos",
           "Cerimônia na íntegra",
           "Same Day Edit",
           "Entrega prioritária"
@@ -145,7 +145,7 @@
     ],
     "additions": [
       {
-        "name": "Ensaio cinematográfico",
+        "name": "Pré-wedding cinematográfico",
         "price": "R$ 1.500"
       },
       {
@@ -181,7 +181,7 @@
           "Cobertura da festa",
           "Até 200 fotos editadas",
           "Entrega digital em alta resolução",
-          "Ensaio fotográfico: + R$ 1.500"
+          "Ensaio fotográfico adicional"
         ]
       },
       {
@@ -195,7 +195,7 @@
           "Cobertura da cerimônia e festa",
           "Curadoria e edição das imagens selecionadas",
           "Entrega digital em alta resolução",
-          "Ensaio fotográfico: + R$ 1.500"
+          "Ensaio fotográfico adicional"
         ]
       },
       {
@@ -210,7 +210,7 @@
           "Abertura da pista de dança",
           "Material capturado com curadoria e edição das imagens selecionadas",
           "Entrega digital",
-          "Ensaio fotográfico: + R$ 1.500"
+          "Ensaio fotográfico adicional"
         ]
       },
       {
@@ -233,7 +233,7 @@
     "additions": [
       {
         "name": "Ensaio fotográfico",
-        "price": "R$ 1.500"
+        "price": "R$ 1.100"
       },
       {
         "name": "Álbum físico",
@@ -260,7 +260,7 @@
           "Cobertura do evento",
           "Teaser cinematográfico de 2 a 3 minutos",
           "Entrega digital",
-          "Ensaio cinematográfico: + R$ 1.500"
+          "Ensaio adicional"
         ]
       },
       {
@@ -275,7 +275,7 @@
           "Teaser cinematográfico",
           "Filme de até 8 minutos",
           "Entrega digital",
-          "Ensaio cinematográfico: + R$ 1.500"
+          "Ensaio adicional"
         ]
       },
       {
@@ -291,7 +291,7 @@
           "Teaser cinematográfico",
           "Filme de até 15 minutos",
           "Entrega digital",
-          "Ensaio cinematográfico: + R$ 1.500"
+          "Ensaio adicional"
         ]
       },
       {
@@ -306,13 +306,13 @@
           "Same Day Edit produzido e exibido durante a festa",
           "Filme de até 15 minutos",
           "Entrega prioritária e digital",
-          "Ensaio cinematográfico incluso (contratante paga apenas o deslocamento)"
+          "Ensaio incluso (contratante paga apenas o deslocamento)"
         ]
       }
     ],
     "additions": [
       {
-        "name": "Ensaio cinematográfico",
+        "name": "Ensaio",
         "price": "R$ 1.500"
       },
       {
