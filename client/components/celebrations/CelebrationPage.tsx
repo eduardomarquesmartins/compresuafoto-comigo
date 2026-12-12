@@ -275,16 +275,18 @@ export default function CelebrationPage({ slug }: { slug: CelebrationSlug }) {
                       <span>R$ {whole}</span>
                       <sup>{cents}</sup>
                     </p>
-                    <div className={`${styles.sessionPrice} ${sessionIncluded ? styles.sessionIncluded : ""}`}>
-                      <span className={styles.sessionEyebrow}>{video ? <Clapperboard size={14} aria-hidden="true" /> : <Camera size={14} aria-hidden="true" />} {sessionIncluded ? "BENEFÍCIO INCLUSO" : "ADICIONAL OPCIONAL"}</span>
-                      <span className={styles.sessionName}>{wedding ? "Pré-wedding" : video ? "Ensaio" : "Ensaio fotográfico"}</span>
+                    <div className={styles.compactSession}>
                       {sessionIncluded ? (
                         <>
-                          <strong className={styles.sessionOffer}>INCLUSO NO EPIC <del>{sessionPrice}</del></strong>
-                          <span className={styles.sessionNote}>Contratante paga apenas o deslocamento</span>
+                          <del className={styles.compactSessionAmount}>+ {sessionPrice}</del>
+                          <span className={styles.compactSessionLabel}>Ensaio incluso</span>
+                          <span className={styles.compactSessionNote}>Contratante paga apenas o deslocamento</span>
                         </>
                       ) : (
-                        <strong className={styles.sessionOffer}><small>Adicione por</small> + {sessionPrice}</strong>
+                        <>
+                          <span className={styles.compactSessionAmount}>+ {sessionPrice}</span>
+                          <span className={styles.compactSessionLabel}>{wedding ? "Pré-wedding" : "Ensaio"}</span>
+                        </>
                       )}
                     </div>
                   </div>
