@@ -384,7 +384,7 @@ export const questions = {
     {
       question: "Qual a diferença entre teaser e filme?",
       answer:
-        "O teaser reúne um recorte breve da celebração. O Essencial prevê teaser cinematográfico de 2 a 3 minutos. O Plus inclui teaser e filme de até 8 minutos; o Premium inclui teaser e filme de até 15 minutos. O Epic prevê filme de até 15 minutos e outros recursos próprios; o teaser não está listado nesse pacote.",
+        "O teaser reúne um recorte breve da celebração. O Essencial prevê teaser de 2 a 3 minutos. O Plus inclui teaser e filme de até 8 minutos; o Premium inclui teaser e filme de até 15 minutos. O Epic prevê filme de até 15 minutos e outros recursos próprios; o teaser não está listado nesse pacote.",
     },
     {
       question: "O ensaio está incluso?",
